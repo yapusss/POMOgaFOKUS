@@ -11,18 +11,18 @@ import store from "./redux/store";
 function Main() {
   return (
     <Provider store={store}>
-      <Router basename={process.env.PUBLIC_URL}>
+      <Router>
         <Switch>
-          <Route path="/">
+          <Route exact path="/">
             <App />
           </Route>
+          <Route path="/settings">
+            <Settings />
+          </Route>
+          <Route path="/report">
+            <Report />
+          </Route>
         </Switch>
-        <Route path="/settings">
-          <Settings />
-        </Route>
-        <Route path="/report">
-          <Report />
-        </Route>
       </Router>
     </Provider>
   );
