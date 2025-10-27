@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/POMOgaFOKUS/static/css/main.39df5059.chunk.css",
+    "main.js": "/POMOgaFOKUS/static/js/main.e1b78cab.chunk.js",
+    "main.js.map": "/POMOgaFOKUS/static/js/main.e1b78cab.chunk.js.map",
+    "runtime-main.js": "/POMOgaFOKUS/static/js/runtime-main.c18625fa.js",
+    "runtime-main.js.map": "/POMOgaFOKUS/static/js/runtime-main.c18625fa.js.map",
+    "static/js/2.e7429a4e.chunk.js": "/POMOgaFOKUS/static/js/2.e7429a4e.chunk.js",
+    "static/js/2.e7429a4e.chunk.js.map": "/POMOgaFOKUS/static/js/2.e7429a4e.chunk.js.map",
+    "index.html": "/POMOgaFOKUS/index.html",
+    "static/css/main.39df5059.chunk.css.map": "/POMOgaFOKUS/static/css/main.39df5059.chunk.css.map",
+    "static/js/2.e7429a4e.chunk.js.LICENSE.txt": "/POMOgaFOKUS/static/js/2.e7429a4e.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.c18625fa.js",
+    "static/js/2.e7429a4e.chunk.js",
+    "static/css/main.39df5059.chunk.css",
+    "static/js/main.e1b78cab.chunk.js"
+  ]
+}
