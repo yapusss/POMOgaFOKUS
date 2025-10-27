@@ -26,12 +26,12 @@ const initialState = {
     },
     [SHORT_BREAK]: {
       id: SHORT_BREAK,
-      label: "Short Break",
+      label: "Rehat Sebentar",
       time: 5,
     },
     [LONG_BREAK]: {
       id: LONG_BREAK,
-      label: "Long Break",
+      label: "Rehat Lama",
       time: 15,
     },
   },
