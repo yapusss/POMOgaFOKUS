@@ -18,9 +18,6 @@ function Main() {
             <App />
           </Route>
         </Switch>
-        <Route path="/login">
-          <EmailLogin />
-        </Route>
         <Route path="/settings">
           <Settings />
         </Route>
